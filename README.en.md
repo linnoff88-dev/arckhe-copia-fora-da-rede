@@ -1,6 +1,6 @@
 # 🗄️ Offline Backup
 
-[![Offline Backup](guia/assets/banner-en.jpg)](https://inematds.github.io/copia-fora-da-rede/guia/en/)
+[![Offline Backup](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ A free kit for keeping a copy of your files offline, on an external hard drive t
 
 ## 📖 User guide
 
-Full guide and step-by-step instructions at **https://inematds.github.io/copia-fora-da-rede/guia/en/**
+Full guide and step-by-step instructions at **https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/en/**
 
 🎬 Short video: [Kodak is going back to microfilm, and your offline copy](https://www.youtube.com/watch?v=qdhqH1GnvIg)
 
@@ -28,7 +28,7 @@ Full guide and step-by-step instructions at **https://inematds.github.io/copia-f
 With the drive connected, open Claude Code or Codex in a folder of your own and paste the following.
 
 ```text
-Read the repository at https://github.com/inematds/copia-fora-da-rede (the README, kit/CHECKLIST.md, and kit/copia_gaveta.py) and explain in plain language what it does and what it doesn’t do. Don’t install, copy, or delete anything until I say yes. Then download the kit into a folder of mine, run the tests, and show me that they passed. Ask me which folders I can’t afford to lose and which drive is the external one. Run the backup with --simular first and show me how many files it would copy and how much space it would use. Once I say yes, make the backup and show me the verification results. At the end, remind me to eject and unplug the drive, and help me set a monthly reminder in my calendar. Never delete anything, either on the computer or on the drive.
+Read the repository at https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede (the README, kit/CHECKLIST.md, and kit/copia_gaveta.py) and explain in plain language what it does and what it doesn’t do. Don’t install, copy, or delete anything until I say yes. Then download the kit into a folder of mine, run the tests, and show me that they passed. Ask me which folders I can’t afford to lose and which drive is the external one. Run the backup with --simular first and show me how many files it would copy and how much space it would use. Once I say yes, make the backup and show me the verification results. At the end, remind me to eject and unplug the drive, and help me set a monthly reminder in my calendar. Never delete anything, either on the computer or on the drive.
 ```
 
 ## What the kit doesn’t promise
@@ -45,7 +45,7 @@ Read the repository at https://github.com/inematds/copia-fora-da-rede (the READM
 Python 3.8 or newer. The program uses only the standard library, so there’s nothing to install with pip. Tested on Linux with Python 3.12 on December 15, 2026. The code uses `pathlib` for all paths, so it should run on macOS and Windows, though it hasn’t been tested on either.
 
 ```bash
-git clone https://github.com/inematds/copia-fora-da-rede.git
+git clone https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede.git
 cd copia-fora-da-rede
 python3 -m unittest discover -s tests -v      # 10 tests
 ```
@@ -96,10 +96,10 @@ The tests cover copying and verification, preservation of an earlier backup on t
 
 ## Three views
 
-- **Roadmap (understand).** Read the [guide](https://inematds.github.io/copia-fora-da-rede/guia/en/).
+- **Roadmap (understand).** Read the [guide](https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/en/).
 - **Kit (use).** Use the files in this repository.
 - **Playbook (build from scratch).** The kit is a single-file program, and this README already explains how it works.
 
 ---
 
-INEMA.CLUB — open and free content at https://inema.club
+ARCKHÉ AI — open and free content at https://arckhe

@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Offline backup — Kodak’s microfilm idea for your files</title>
 <meta name="description" content="An online attack can erase files on connected devices. Back up your files to a hard drive, check that the backup works, then unplug the drive and put it in a drawer. Free kit.">
 <meta property="og:title" content="Offline backup keeps your files safe from online attacks">
-<meta property="og:description" content="Kodak’s microfilm idea, with a hard drive in your drawer. Free at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/copia-fora-da-rede/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/copia-fora-da-rede/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/copia-fora-da-rede/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/copia-fora-da-rede/guia/es/">
+<meta property="og:description" content="Kodak’s microfilm idea, with a hard drive in your drawer. Free at arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -183,7 +184,7 @@
   .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
   .msgs{display:grid;gap:10px;margin-top:6px}
   .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
-  .msg u{color:#53bdeb;text-decoration:underline}
+  .msg u{color:#697B93;text-decoration:underline}
   .lista{list-style:none;margin:0;padding:0}
   .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
   .lista li:first-child{border-top:none}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -284,13 +285,13 @@
 .cn-bx{flex:1;min-width:0;border:1px solid var(--line);border-radius:12px;padding:10px 8px;background:var(--card);display:flex;flex-direction:column;gap:6px;text-align:center;transition:border-color .4s,background .4s}
 .cn-bx b{font:700 .8rem Sora,sans-serif}
 .cn-bx span{font:600 .74rem Inter,sans-serif;border-radius:999px;padding:.2em .5em}
-.cn-bx .ok{color:#0E6B55;background:#7CE0C622}
-body:not(.light) .cn-bx .ok{color:#7CE0C6}
+.cn-bx .ok{color:#0E6B55;background:#6C67BD22}
+body:not(.light) .cn-bx .ok{color:#6C67BD}
 .cn-bx .bad{display:none;color:#fff;background:#d4473b}
 .cn-bx .bad.on{display:block}
 .cn-bx:has(.bad.on){border-color:#d4473b;background:#d4473b18}
 .cn-bx:has(.bad.on) .ok{display:none}
-.cn-bx .salvo{opacity:0;color:var(--tinta,#1a1206);background:var(--amb)}
+.cn-bx .salvo{opacity:0;color:var(--tinta,#0a0a14);background:var(--amb)}
 .cn-bx .salvo.on{opacity:1}
 .cn-fio{flex:0 0 14px;align-self:center;height:3px;background:var(--line)}
 .cn-fio.on{background:var(--amb)}
@@ -327,9 +328,7 @@ body:not(.light) .cn-bx .ok{color:#7CE0C6}
   <span class="marca">
     <a class="logo" href="#top">🗄️ Offline backup</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections"><a href="#jeitos">3 places</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#video">Video</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
@@ -603,13 +602,13 @@ body:not(.light) .cn-bx .ok{color:#7CE0C6}
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the https://github.com/inematds/copia-fora-da-rede repository (the README, kit/CHECKLIST.md, and kit/copia_gaveta.py) and explain in plain language what it does and what it doesn't do. Wait for me to say yes before you install, copy, or delete anything. Then download the kit to one of my folders, run the tests, and show me that they passed. Ask me which folders I can't afford to lose and which drive is my external drive. First, run the backup with --simular. Show me how many files it would copy and how much space it would take. Once I say yes, run the backup and show me the verification results. When you're done, remind me to eject and disconnect the external drive and help me set a monthly reminder on my calendar. Never delete anything from my computer or the external drive.</pre>
+<pre id="pedidoTxt">Read the https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede repository (the README, kit/CHECKLIST.md, and kit/copia_gaveta.py) and explain in plain language what it does and what it doesn't do. Wait for me to say yes before you install, copy, or delete anything. Then download the kit to one of my folders, run the tests, and show me that they passed. Ask me which folders I can't afford to lose and which drive is my external drive. First, run the backup with --simular. Show me how many files it would copy and how much space it would take. Once I say yes, run the backup and show me the verification results. When you're done, remind me to eject and disconnect the external drive and help me set a monthly reminder on my calendar. Never delete anything from my computer or the external drive.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Just want to see how it works without installing anything?</h3><p class="mut">Read the <a href="https://github.com/inematds/copia-fora-da-rede/blob/main/kit/CHECKLIST.md" target="_blank" rel="noopener">checklist</a> and do it yourself. Copy your folders into a dated folder on the external drive. Open three files on the drive, then disconnect it and put it away.</p></div>
-<div class="bloco"><h3>Where can you download it?</h3><p class="mut">There's no installer. The kit contains a small program and a checklist. You can find the repository at <a href="https://github.com/inematds/copia-fora-da-rede" target="_blank" rel="noopener">github.com/inematds/copia-fora-da-rede</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/inematds/copia-fora-da-rede/blob/main/README.en.md" target="_blank" rel="noopener">README</a> has the commands and files, plus step-by-step instructions that show who does what.</p></div>
+<div class="bloco"><h3>Just want to see how it works without installing anything?</h3><p class="mut">Read the <a href="https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede/blob/main/kit/CHECKLIST.md" target="_blank" rel="noopener">checklist</a> and do it yourself. Copy your folders into a dated folder on the external drive. Open three files on the drive, then disconnect it and put it away.</p></div>
+<div class="bloco"><h3>Where can you download it?</h3><p class="mut">There's no installer. The kit contains a small program and a checklist. You can find the repository at <a href="https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-copia-fora-da-rede</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede/blob/main/README.en.md" target="_blank" rel="noopener">README</a> has the commands and files, plus step-by-step instructions that show who does what.</p></div>
 </div>
 </div></div></section>
 
@@ -620,7 +619,7 @@ body:not(.light) .cn-bx .ok{color:#7CE0C6}
 <figure class="short"><a href="https://www.youtube.com/shorts/qdhqH1GnvIg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/qdhqH1GnvIg/oar2.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qdhqH1GnvIg/hqdefault.jpg'" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span><span class="vh">Watch the short video on YouTube</span></a><figcaption>Kodak is bringing back microfilm. Here’s how to make your own offline copy at home.</figcaption></figure>
 </div>
 </div><div class="wrap"><!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
-<style>.gv{--gv-a:var(--amb,var(--fill,#FACC15));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Understand the project<span class="gv-n">1</span><span class="gv-o">(in Portuguese)</span></h3><div class="gv-ex gv-1"><div class="gv-c"><button type="button" class="gv-v" data-id="qdhqH1GnvIg" aria-label="Watch: A Kodak vai voltar ao microfilme: o hacker não alcança essa cópia"><img src="https://i.ytimg.com/vi/qdhqH1GnvIg/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qdhqH1GnvIg/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">A Kodak vai voltar ao microfilme: o hacker não alcança essa cópia</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
+<style>.gv{--gv-a:var(--amb,var(--fill,#6C67BD));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Understand the project<span class="gv-n">1</span><span class="gv-o">(in Portuguese)</span></h3><div class="gv-ex gv-1"><div class="gv-c"><button type="button" class="gv-v" data-id="qdhqH1GnvIg" aria-label="Watch: A Kodak vai voltar ao microfilme: o hacker não alcança essa cópia"><img src="https://i.ytimg.com/vi/qdhqH1GnvIg/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qdhqH1GnvIg/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">A Kodak vai voltar ao microfilme: o hacker não alcança essa cópia</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
 <!-- VIDEOS:FIM --></div></section>
 
 <section id="prova"><div class="wrap">
@@ -649,18 +648,18 @@ body:not(.light) .cn-bx .ok{color:#7CE0C6}
 
 <section class="fecho"><div class="wrap">
 <h2>If you lost everything today, what would you miss most?</h2>
-<p>The Offline Backup kit is free and available online at inema.club.</p>
+<p>The Offline Backup kit is free and available online at arckhe.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
-<p class="tresv"><a href="https://github.com/inematds/copia-fora-da-rede/blob/main/kit/CHECKLIST.md" target="_blank" rel="noopener">Checklist</a><a href="https://github.com/inematds/copia-fora-da-rede#o-processo-do-início-ao-fim" target="_blank" rel="noopener">The process from start to finish</a><a href="https://github.com/inematds/copia-fora-da-rede" target="_blank" rel="noopener">The kit on GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede/blob/main/kit/CHECKLIST.md" target="_blank" rel="noopener">Checklist</a><a href="https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede#o-processo-do-início-ao-fim" target="_blank" rel="noopener">The process from start to finish</a><a href="https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Offline backup · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/copia-fora-da-rede" target="_blank" rel="noopener">GitHub</a>
+    <span>Offline backup · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

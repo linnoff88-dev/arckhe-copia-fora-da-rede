@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""copia_gaveta.py — cópia fora da rede, com conferência (kit copia-fora-da-rede, INEMA.CLUB).
+"""copia_gaveta.py — cópia fora da rede, com conferência (kit copia-fora-da-rede, ARCKHÉ AI).
 
 Faz a parte chata da "cópia na gaveta": copia uma pasta para um HD externo numa pasta
 com a data (sem apagar as cópias antigas), grava a impressão digital (SHA-256) de cada

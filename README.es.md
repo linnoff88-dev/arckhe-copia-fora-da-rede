@@ -1,6 +1,6 @@
 # 🗄️ Copia fuera de la red
 
-[![Copia fuera de la red](guia/assets/banner-es.jpg)](https://inematds.github.io/copia-fora-da-rede/guia/es/)
+[![Copia fuera de la red](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Un kit gratuito para guardar una copia de tus archivos fuera de la red, en un di
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y pasos detallados) en **https://inematds.github.io/copia-fora-da-rede/guia/es/**
+Guía completa (página de presentación y pasos detallados) en **https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/es/**
 
 🎬 Video corto: [Kodak vuelve al microfilme, y tu copia fuera de la red](https://www.youtube.com/watch?v=qdhqH1GnvIg)
 
@@ -28,7 +28,7 @@ Guía completa (página de presentación y pasos detallados) en **https://inemat
 Conecta el disco duro, abre Claude Code o Codex en una carpeta tuya y pega este texto.
 
 ```text
-Lee el repositorio https://github.com/inematds/copia-fora-da-rede (el README, kit/CHECKLIST.md y kit/copia_gaveta.py) y explícame con palabras sencillas qué hace y qué no hace. No instales, copies ni borres nada sin mi autorización. Después, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que se han superado. Pregúntame qué carpetas no puedo perder y cuál es el disco duro externo. Primero, simula la copia con --simular y muéstrame cuántos archivos se copiarían y cuánto espacio ocuparían. Cuando te dé permiso, haz la copia y muéstrame el resultado de la verificación. Al final, recuérdame que expulse y desconecte el disco duro y ayúdame a configurar un recordatorio mensual en mi calendario. Nunca borres nada, ni en el ordenador ni en el disco duro.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede (el README, kit/CHECKLIST.md y kit/copia_gaveta.py) y explícame con palabras sencillas qué hace y qué no hace. No instales, copies ni borres nada sin mi autorización. Después, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que se han superado. Pregúntame qué carpetas no puedo perder y cuál es el disco duro externo. Primero, simula la copia con --simular y muéstrame cuántos archivos se copiarían y cuánto espacio ocuparían. Cuando te dé permiso, haz la copia y muéstrame el resultado de la verificación. Al final, recuérdame que expulse y desconecte el disco duro y ayúdame a configurar un recordatorio mensual en mi calendario. Nunca borres nada, ni en el ordenador ni en el disco duro.
 ```
 
 ## Qué no promete el kit
@@ -44,7 +44,7 @@ Lee el repositorio https://github.com/inematds/copia-fora-da-rede (el README, ki
 **Requisitos previos.** Python 3.8 o posterior. Solo se usa la biblioteca estándar y no hace falta instalar nada con pip. Se probó en Linux con Python 3.12 el 15/12/2026. El código usa únicamente rutas de `pathlib`, así que debería funcionar en macOS y Windows, aunque no se ha probado en esos sistemas.
 
 ```bash
-git clone https://github.com/inematds/copia-fora-da-rede.git
+git clone https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede.git
 cd copia-fora-da-rede
 python3 -m unittest discover -s tests -v      # 10 pruebas
 ```
@@ -95,10 +95,10 @@ La copia y su verificación, la conservación de una copia anterior al repetir e
 
 ## Tres perspectivas
 
-- **Hoja de ruta (entender).** Consulta la [guía](https://inematds.github.io/copia-fora-da-rede/guia/es/).
+- **Hoja de ruta (entender).** Consulta la [guía](https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/es/).
 - **Kit (usar).** Usa este repositorio.
 - **Playbook (construir desde cero).** El kit consta de un programa de un solo archivo. La sección «Cómo funciona por dentro» de este README hace las veces de playbook.
 
 ---
 
-INEMA.CLUB — contenido abierto y gratuito en https://inema.club
+ARCKHÉ AI — contenido abierto y gratuito en https://arckhe

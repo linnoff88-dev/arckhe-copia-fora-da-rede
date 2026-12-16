@@ -4,7 +4,7 @@ Cole o texto abaixo no Claude Code ou no Codex, aberto na pasta onde você baixo
 
 ```text
 Quero montar uma cópia dos meus arquivos fora da rede, usando o kit copia-fora-da-rede
-(https://github.com/inematds/copia-fora-da-rede).
+(https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede).
 
 1. Leia o README e o kit/CHECKLIST.md.
 2. Me pergunte quais pastas não posso perder e qual é o HD externo (letra ou caminho).

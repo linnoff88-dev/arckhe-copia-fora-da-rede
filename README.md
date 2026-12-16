@@ -1,6 +1,6 @@
 # 🗄️ Cópia fora da rede
 
-[![Cópia fora da rede](guia/assets/banner.jpg)](https://inematds.github.io/copia-fora-da-rede/guia/)
+[![Cópia fora da rede](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Um kit gratuito para você guardar uma cópia dos seus arquivos fora da rede: nu
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/copia-fora-da-rede/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/**
 
 🎬 Vídeo curto: [A Kodak vai voltar ao microfilme, e a sua cópia fora da rede](https://www.youtube.com/watch?v=qdhqH1GnvIg)
 
@@ -28,7 +28,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/copia-fora
 Abra o Claude Code ou o Codex numa pasta sua, com o HD ligado, e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/copia-fora-da-rede (o README, o kit/CHECKLIST.md e o kit/copia_gaveta.py) e me explique em linguagem simples o que ele faz e o que não faz. Não instale, não copie e não apague nada antes do meu sim. Depois: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Me pergunte quais pastas eu não posso perder e qual é o HD externo. Rode primeiro a cópia com --simular e me mostre quantos arquivos e quanto espaço vai usar. Com o meu sim, faça a cópia e me mostre a conferência. No fim, me lembre de ejetar e desconectar o HD e me ajude a marcar um lembrete mensal no meu calendário. Nunca apague nada, nem no computador nem no HD.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede (o README, o kit/CHECKLIST.md e o kit/copia_gaveta.py) e me explique em linguagem simples o que ele faz e o que não faz. Não instale, não copie e não apague nada antes do meu sim. Depois: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Me pergunte quais pastas eu não posso perder e qual é o HD externo. Rode primeiro a cópia com --simular e me mostre quantos arquivos e quanto espaço vai usar. Com o meu sim, faça a cópia e me mostre a conferência. No fim, me lembre de ejetar e desconectar o HD e me ajude a marcar um lembrete mensal no meu calendário. Nunca apague nada, nem no computador nem no HD.
 ```
 
 ## O que o kit não promete
@@ -44,7 +44,7 @@ Leia o repositório https://github.com/inematds/copia-fora-da-rede (o README, o 
 **Pré-requisitos:** Python 3.8 ou mais novo (só a biblioteca padrão; nada para instalar com pip). Testado em Linux com Python 3.12 em 15/12/2026. O código usa só caminhos do `pathlib`, então deve rodar no macOS e no Windows, mas não foi testado neles.
 
 ```bash
-git clone https://github.com/inematds/copia-fora-da-rede.git
+git clone https://github.com/linnoff88-dev/arckhe-copia-fora-da-rede.git
 cd copia-fora-da-rede
 python3 -m unittest discover -s tests -v      # 10 testes
 ```
@@ -95,10 +95,10 @@ Quem faz: 🧠 você (com a IA, se quiser) · ⚙️ o programa · 🤖 a IA (Cl
 
 ## Três visões
 
-- **Roadmap (entender):** o [guia](https://inematds.github.io/copia-fora-da-rede/guia/).
+- **Roadmap (entender):** o [guia](https://linnoff88-dev.github.io/arckhe-copia-fora-da-rede/guia/).
 - **Kit (usar):** este repositório.
 - **Playbook (construir do zero):** não tem; o kit é um programa de um arquivo só, e o README acima já mostra como ele funciona por dentro.
 
 ---
 
-INEMA.CLUB — conteúdo aberto e gratuito: https://inema.club
+ARCKHÉ AI — conteúdo aberto e gratuito: https://arckhe
